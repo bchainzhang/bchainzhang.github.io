@@ -82,8 +82,10 @@ Dory: Asynchronous BFT with Reduced Communication and Improved Efficiency.
 
 
 ## Publication
+- Jingyi Wang, Jia Wang, Wanxin Song, Haibin Zhang, Yiwei Ru, Wei Li. 
+HET: White-Box Operator Benchmarking and Counterfactual Attribution for AI Inference Migration. AAAI 2027. 
 - Baohan Huang, Haibin Zhang, Sisi Duan, and An Wang. JellyFish: Practical Asynchronous BFT from More
-Efficient MVBA. IEEE TDSC. 
+Efficient MVBA. IEEE TDSC, 2026. 
 - Yu Cui, Yifei Liu, Hang Fu, Sicheng Pan, Haibin Zhang, Cong Zuo, and Licheng Wang.
 Can LLMs Threaten Human Survival? Benchmarking Potential Existential Threats from LLMs via Prefix Completion. AACL 2026. 
 - Yu Cui, Hang Fu, Haibin Zhang, Licheng Wang, and Cong Zuo. Free-MAD: Consensus-Free Multi-Agent Debate. ACL 2026 Findings. 
